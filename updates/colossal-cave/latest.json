@@ -1,23 +1,28 @@
 {
   "schema": 1,
   "game": "colossal-cave",
-  "version": "0.80",
+  "version": "0.81",
   "release_date": "2026-12-07",
   "full": {
-    "url": "https://github.com/Loxnine/Adventure-Follower/releases/download/colossal-cave-v0.80/Colossal_Cave_Adventure_V0.80.zip",
-    "size": 423166,
-    "sha256": "342d3802a25722e8dd83d189e2037903666ec26d7ed887e3ea6118b19f15430f"
+    "url": "https://github.com/Loxnine/Adventure-Follower/releases/download/colossal-cave-v0.81/Colossal_Cave_Adventure_V0.81.zip",
+    "size": 429643,
+    "sha256": "f12e4dd01c1c245cda4e562e453a358352995ece3753e07f6702d12af339663f"
   },
   "deltas": {
     "0.78": {
-      "url": "https://github.com/Loxnine/Adventure-Follower/releases/download/colossal-cave-v0.80/Colossal_Cave_Adventure_V0.78_to_V0.80_Update.zip",
-      "size": 308092,
-      "sha256": "e72ec7101ee2b3ced9abd550202142b4fd4b0d7fb4386075ae89e4aadb7ee52d"
+      "url": "https://github.com/Loxnine/Adventure-Follower/releases/download/colossal-cave-v0.81/Colossal_Cave_Adventure_V0.78_to_V0.81_Update.zip",
+      "size": 318052,
+      "sha256": "566fc73dd4301630b0f47ef52e7049e92893f8ed4170a6de2a79a8d4d8deb8b3"
     },
     "0.79": {
-      "url": "https://github.com/Loxnine/Adventure-Follower/releases/download/colossal-cave-v0.80/Colossal_Cave_Adventure_V0.79_to_V0.80_Update.zip",
-      "size": 306115,
-      "sha256": "228ca85e1fa80cb4b0998ed2b8ef16f67f43f848bfde3d03c4292c9f8759b8d2"
+      "url": "https://github.com/Loxnine/Adventure-Follower/releases/download/colossal-cave-v0.81/Colossal_Cave_Adventure_V0.79_to_V0.81_Update.zip",
+      "size": 316075,
+      "sha256": "aee1b26856f7ebb41c03328da025903f3b9cacd2411d90918e31bd33512014b0"
+    },
+    "0.80": {
+      "url": "https://github.com/Loxnine/Adventure-Follower/releases/download/colossal-cave-v0.81/Colossal_Cave_Adventure_V0.80_to_V0.81_Update.zip",
+      "size": 303650,
+      "sha256": "0dee92de17b75e526c1074faf9fa707982f7fc4a4a14f8123683cf5bb7d7184a"
     }
   }
 }

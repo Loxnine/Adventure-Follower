@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "game": "colossal-cave",
+  "version": "0.78",
+  "release_date": "2026-12-07",
+  "full": {
+    "url": "https://github.com/Loxnine/Adventure-Follower/releases/download/colossal-cave-v0.78/Colossal_Cave_350_Integrated_Follower_V0.78.zip",
+    "size": 414493,
+    "sha256": "16739e2ba7eb800c891366a9d8eb46b5c75d32d807d37fb9d25224445301573e"
+  },
+  "deltas": {}
+}
